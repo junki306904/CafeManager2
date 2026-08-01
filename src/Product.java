@@ -6,8 +6,38 @@ public class Product {
     private int stock;
     private boolean soldOut;
 
+    Product() {}
+
     public int getNumber() {
         return number;
+    }
+
+    public boolean getSoldOut() {
+        return soldOut;
+    }
+
+    public int getPrice() {
+        return price;
+    }
+
+    public int getStock() {
+        return stock;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setPrice(int price) {
+        this.price = price;
+    }
+
+    public void setStock(int stock) {
+        this.stock = stock;
     }
 
     Product(int number, String name, int price, int stock) {
@@ -38,6 +68,7 @@ public class Product {
     }
 
     public void printInfo() {
+        System.out.println("=========================");
         System.out.println("상품 번호 : " + number);
         System.out.println("상품 이름 : " + name);
         System.out.println("상품 가격 : " + price);

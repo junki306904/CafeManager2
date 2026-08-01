@@ -3,7 +3,7 @@ public class Order {
     private int ordNumber;
     private int csNumber;
     private String csName;
-    private int csLevel;
+    private String csLevel;
     private int menuNumber;
     private String menuName;
     private int orderAmount;
@@ -12,6 +12,38 @@ public class Order {
     private int usedPointAmount;
     private int totalPayment;
     private int earnedPoint;
+
+    Order(int orderNumber, int csNumber, String csName, String csLevel, int menuNumber, String menuName, int orderAmount,
+          int totalBeforePayment, int discountAmount, int usedPointAmount, int totalPayment, int earnedPoint) {
+        this.orderAmount = orderNumber;
+        this.csNumber = csNumber;
+        this. csName = csName;
+        this.csLevel = csLevel;
+        this.menuNumber = menuNumber;
+        this.menuName = menuName;
+        this.orderAmount = orderAmount;
+        this.totalBeforePayment = totalBeforePayment;
+        this.discountAmount = discountAmount;
+        this.usedPointAmount = usedPointAmount;
+        this.totalPayment = totalPayment;
+        this.earnedPoint = earnedPoint;
+    }
+
+    public String getMenuName() {
+        return menuName;
+    }
+
+    public int getOrderAmount() {
+        return orderAmount;
+    }
+
+    public int getCsNumber() {
+        return csNumber;
+    }
+
+    public int getTotalBeforePayment() {
+        return totalBeforePayment;
+    }
 
 
 

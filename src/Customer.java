@@ -4,7 +4,40 @@ public class Customer {
     private String csName;
     private int point;
     private int totalPayAmount;
-    private int csLevel;
+    private String csLevel;
+
+    Customer(int csNumber, String csName) {
+        this.csNumber = csNumber;
+        this.csName = csName;
+    }
+
+    public int getTotalPayAmount() {
+        return totalPayAmount;
+    }
+
+    public void updateTotalPayment(int amount) {
+        totalPayAmount += amount;
+    }
+
+    public int getPoint() {
+        return point;
+    }
+
+    public String getCsName() {
+        return csName;
+    }
+
+    public String getCsLevel() {
+        return "";
+    }
+
+    public void setCsName(String csName) {
+        this.csName = csName;
+    }
+
+    public int getCsNumber() {
+        return csNumber;
+    }
 
     public int calculateDiscount(int orderAmount) {
         return 0;
@@ -24,5 +57,14 @@ public class Customer {
         }
         point -= amount;
         return true;
+    }
+
+    public void printInfo() {
+        System.out.println("==============================");
+        System.out.println("고객 번호 : " + csNumber);
+        System.out.println("고객 이름 : " + csName);
+        System.out.println("고객 등급 : " + getCsLevel());
+        System.out.println("보유 포인트 : " + point);
+        System.out.println("누적 결제 금액 " + totalPayAmount);
     }
 }
