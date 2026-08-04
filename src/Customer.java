@@ -1,10 +1,15 @@
+interface CustomerType {
+    int NORMAL_CUSTOMER = 1;
+    int MEMBER_CUSTOMER = 2;
+    int VIP_CUSTOMER = 3;
+}
+
 public class Customer {
 
     private int csNumber;
     private String csName;
     private int point;
     private int totalPayAmount;
-    private String csLevel;
 
     Customer(int csNumber, String csName) {
         this.csNumber = csNumber;
@@ -27,7 +32,7 @@ public class Customer {
         return csName;
     }
 
-    public String getCsLevel() {
+    public String getCsType() {
         return "";
     }
 
@@ -63,7 +68,7 @@ public class Customer {
         System.out.println("==============================");
         System.out.println("고객 번호 : " + csNumber);
         System.out.println("고객 이름 : " + csName);
-        System.out.println("고객 등급 : " + getCsLevel());
+        System.out.println("고객 등급 : " + getCsType());
         System.out.println("보유 포인트 : " + point);
         System.out.println("누적 결제 금액 " + totalPayAmount);
     }

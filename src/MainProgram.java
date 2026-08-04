@@ -62,7 +62,7 @@ public class MainProgram {
                     manager.customerPoint(getMenu);
                     break;
                 case 19:
-                    manager.findCustomerByLevel(getMenu);
+                    manager.findCustomerByType(getMenu);
                     break;
                 case 20:
                     manager.bestMenu();
@@ -74,7 +74,7 @@ public class MainProgram {
                     manager.lowStockMenu();
                     break;
                 case 23:
-                    manager.salesByLevel();
+                    manager.salesByType();
                     break;
                 case 24:
                     manager.print();

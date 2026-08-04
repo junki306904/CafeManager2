@@ -1,11 +1,8 @@
 public class Order {
 
     private int ordNumber;
-    private int csNumber;
-    private String csName;
-    private String csLevel;
-    private int menuNumber;
-    private String menuName;
+    private Customer c;
+    private Menu m;
     private int orderAmount;
     private int totalBeforePayment;
     private int discountAmount;
@@ -13,14 +10,11 @@ public class Order {
     private int totalPayment;
     private int earnedPoint;
 
-    Order(int orderNumber, int csNumber, String csName, String csLevel, int menuNumber, String menuName, int orderAmount,
+    Order(int orderNumber,Customer c,Menu m, int orderAmount,
           int totalBeforePayment, int discountAmount, int usedPointAmount, int totalPayment, int earnedPoint) {
-        this.orderAmount = orderNumber;
-        this.csNumber = csNumber;
-        this. csName = csName;
-        this.csLevel = csLevel;
-        this.menuNumber = menuNumber;
-        this.menuName = menuName;
+        this.ordNumber = orderNumber;
+        this.c = c;
+        this.m = m;
         this.orderAmount = orderAmount;
         this.totalBeforePayment = totalBeforePayment;
         this.discountAmount = discountAmount;
@@ -30,7 +24,7 @@ public class Order {
     }
 
     public String getMenuName() {
-        return menuName;
+        return m.getName();
     }
 
     public int getOrderAmount() {
@@ -38,7 +32,7 @@ public class Order {
     }
 
     public int getCsNumber() {
-        return csNumber;
+        return c.getCsNumber();
     }
 
     public int getTotalBeforePayment() {
@@ -49,9 +43,9 @@ public class Order {
 
     public void printOrderInfo() {
         System.out.println("주문 번호 : " + ordNumber);
-        System.out.println("고객명 : " + csName);
-        System.out.println("고객 등급 : " + csLevel);
-        System.out.println("메뉴명 : " + menuName);
+        System.out.println("고객명 : " + c.getCsName());
+        System.out.println("고객 등급 : " + c.getCsType());
+        System.out.println("메뉴명 : " + m.getName());
         System.out.println("주문 수량 : " + orderAmount);
         System.out.println("주문 전 금액 : " + totalBeforePayment);
         System.out.println("할인 금액 : " + discountAmount);

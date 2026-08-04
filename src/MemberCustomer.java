@@ -5,7 +5,7 @@ public class MemberCustomer extends Customer{
     }
 
     @Override
-    public String getCsLevel() {
+    public String getCsType() {
         return "일반 회원";
     }
 

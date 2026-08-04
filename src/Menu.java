@@ -2,8 +2,6 @@ public class Menu extends Product{
 
     private String category;
 
-    Menu() {
-    }
     @Override
     public void printInfo() {
         super.printInfo();

@@ -12,7 +12,7 @@ public class Product {
         return number;
     }
 
-    public boolean getSoldOut() {
+    public boolean isSoldOut() {
         return soldOut;
     }
 
@@ -58,13 +58,12 @@ public class Product {
         updateSoldOut();
     }
 
-    public boolean reduceStock(int amount) {
+    public void reduceStock(int amount) {
         if(amount <= 0 || amount > stock) {
-            return false;
+            return;
         }
         stock -= amount;
         updateSoldOut();
-        return true;
     }
 
     public void printInfo() {
@@ -73,7 +72,7 @@ public class Product {
         System.out.println("상품 이름 : " + name);
         System.out.println("상품 가격 : " + price);
         System.out.println("재고 수량 : " + stock);
-        if(soldOut == true) {
+        if(soldOut) {
             System.out.println("품절 여부 : O");
         }
         else {

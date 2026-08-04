@@ -116,7 +116,7 @@ public class InputMenu {
         return sc.nextInt();
     }
 
-    public String inputCustomerLevel() {
+    public String inputCustomerTypeName() {
         System.out.print("고객 유형 : ");
         return sc.next();
     }

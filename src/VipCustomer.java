@@ -5,7 +5,7 @@ public class VipCustomer extends Customer{
     }
 
     @Override
-    public String getCsLevel() {
+    public String getCsType() {
         return "VIP 고객";
     }
 
